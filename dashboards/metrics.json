@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:21:51.240432+00:00",
+  "generated_at": "2026-12-13T21:28:52.237115+00:00",
   "api_usage": {
     "used": 24,
     "remaining": 499976
@@ -7,188 +7,204 @@
   "chains": [
     {
       "chain": "Ethereum",
-      "block_height": 26618905,
-      "tx_count": 169,
+      "block_height": 26624028,
+      "tx_count": 176,
       "avg_fee": 0.06,
-      "tps": 14.08,
-      "utilization": 41.85,
+      "tps": 14.67,
+      "utilization": 28.17,
       "whales": [],
       "history": [
         {
-          "height": 26618896,
-          "tx_count": 132,
-          "base_fee_gwei": 0.05,
+          "height": 26624019,
+          "tx_count": 244,
+          "base_fee_gwei": 0.06,
           "tps": 0.0,
-          "utilization": 37.56,
-          "timestamp": 1797135575
+          "utilization": 54.35,
+          "timestamp": 1797197195
         },
         {
-          "height": 26618897,
-          "tx_count": 143,
-          "base_fee_gwei": 0.05,
-          "tps": 11.92,
-          "utilization": 36.27,
-          "timestamp": 1797135587
-        },
-        {
-          "height": 26618898,
-          "tx_count": 51,
-          "base_fee_gwei": 0.05,
-          "tps": 4.25,
-          "utilization": 22.28,
-          "timestamp": 1797135599
-        },
-        {
-          "height": 26618899,
-          "tx_count": 235,
-          "base_fee_gwei": 0.05,
-          "tps": 19.58,
-          "utilization": 97.42,
-          "timestamp": 1797135611
-        },
-        {
-          "height": 26618900,
-          "tx_count": 230,
-          "base_fee_gwei": 0.05,
-          "tps": 19.17,
-          "utilization": 96.37,
-          "timestamp": 1797135623
-        },
-        {
-          "height": 26618901,
-          "tx_count": 210,
+          "height": 26624020,
+          "tx_count": 256,
           "base_fee_gwei": 0.06,
-          "tps": 17.5,
-          "utilization": 60.7,
-          "timestamp": 1797135635
+          "tps": 21.33,
+          "utilization": 28.5,
+          "timestamp": 1797197207
         },
         {
-          "height": 26618902,
-          "tx_count": 174,
+          "height": 26624021,
+          "tx_count": 291,
           "base_fee_gwei": 0.06,
-          "tps": 14.5,
-          "utilization": 37.44,
-          "timestamp": 1797135647
+          "tps": 24.25,
+          "utilization": 43.12,
+          "timestamp": 1797197219
         },
         {
-          "height": 26618903,
-          "tx_count": 151,
+          "height": 26624022,
+          "tx_count": 382,
           "base_fee_gwei": 0.06,
-          "tps": 12.58,
-          "utilization": 53.64,
-          "timestamp": 1797135659
+          "tps": 31.83,
+          "utilization": 62.06,
+          "timestamp": 1797197231
         },
         {
-          "height": 26618904,
-          "tx_count": 297,
+          "height": 26624023,
+          "tx_count": 259,
           "base_fee_gwei": 0.06,
-          "tps": 24.75,
-          "utilization": 66.61,
-          "timestamp": 1797135671
+          "tps": 21.58,
+          "utilization": 64.38,
+          "timestamp": 1797197243
         },
         {
-          "height": 26618905,
-          "tx_count": 169,
+          "height": 26624024,
+          "tx_count": 222,
           "base_fee_gwei": 0.06,
-          "tps": 14.08,
-          "utilization": 41.85,
-          "timestamp": 1797135683
+          "tps": 18.5,
+          "utilization": 31.65,
+          "timestamp": 1797197255
+        },
+        {
+          "height": 26624025,
+          "tx_count": 256,
+          "base_fee_gwei": 0.06,
+          "tps": 21.33,
+          "utilization": 53.12,
+          "timestamp": 1797197267
+        },
+        {
+          "height": 26624026,
+          "tx_count": 242,
+          "base_fee_gwei": 0.06,
+          "tps": 20.17,
+          "utilization": 48.88,
+          "timestamp": 1797197279
+        },
+        {
+          "height": 26624027,
+          "tx_count": 391,
+          "base_fee_gwei": 0.06,
+          "tps": 32.58,
+          "utilization": 59.46,
+          "timestamp": 1797197291
+        },
+        {
+          "height": 26624028,
+          "tx_count": 176,
+          "base_fee_gwei": 0.06,
+          "tps": 14.67,
+          "utilization": 28.17,
+          "timestamp": 1797197303
         }
       ]
     },
     {
       "chain": "Bitcoin",
-      "block_height": 979917,
-      "tx_count": 4789,
-      "avg_fee_sat_vbyte": 0,
-      "tps": 37.12,
-      "utilization": 99.88,
+      "block_height": 980035,
+      "tx_count": 5303,
+      "avg_fee_sat_vbyte": 1,
+      "tps": 8.1,
+      "utilization": 99.8,
       "whales": [
         {
-          "txid": "1991b6636a268a71b12259b01839ec4309a7220e920c6c8e1b3a3aba779f5c52",
-          "value_btc": 197.64
+          "txid": "20a5b72e1457ae20428503a3adfda7d1703a4dfcd070607d134c5a494493f290",
+          "value_btc": 166.52
+        },
+        {
+          "txid": "965d1c3d97bede3597a39595153e9c659a96e8e65b4fa0c89a98f1b09d2f405f",
+          "value_btc": 166.52
+        },
+        {
+          "txid": "190c08d98f8b308c7d34336ac30afbcc698388c6130f96c6c16b59545a7a588d",
+          "value_btc": 166.5
+        },
+        {
+          "txid": "198075bdc9b6d284a2908ea24efae2531a48e69857641a6743e5307240dc0884",
+          "value_btc": 1138.09
+        },
+        {
+          "txid": "d20554877e69d2d257f07af7ca768cc5978ccc08de6c70867629259b2bec7eea",
+          "value_btc": 110.14
         }
       ],
       "history": [
         {
-          "height": 979908,
-          "tx_count": 3438,
+          "height": 980026,
+          "tx_count": 6537,
           "avg_fee_sat_vbyte": 0,
           "tps": 0.0,
-          "utilization": 99.8,
-          "timestamp": 1797129067
-        },
-        {
-          "height": 979909,
-          "tx_count": 7703,
-          "avg_fee_sat_vbyte": 0,
-          "tps": 43.52,
-          "utilization": 99.8,
-          "timestamp": 1797129244
-        },
-        {
-          "height": 979910,
-          "tx_count": 7338,
-          "avg_fee_sat_vbyte": 0,
-          "tps": 33.2,
-          "utilization": 99.8,
-          "timestamp": 1797129465
-        },
-        {
-          "height": 979911,
-          "tx_count": 6649,
-          "avg_fee_sat_vbyte": 0,
-          "tps": 23.66,
           "utilization": 99.79,
-          "timestamp": 1797129746
+          "timestamp": 1797192717
         },
         {
-          "height": 979912,
-          "tx_count": 4544,
-          "avg_fee_sat_vbyte": 0,
-          "tps": 52.23,
-          "utilization": 99.8,
-          "timestamp": 1797129833
-        },
-        {
-          "height": 979913,
-          "tx_count": 2682,
-          "avg_fee_sat_vbyte": 2,
-          "tps": 1.63,
-          "utilization": 99.79,
-          "timestamp": 1797131481
-        },
-        {
-          "height": 979914,
-          "tx_count": 4282,
+          "height": 980027,
+          "tx_count": 4846,
           "avg_fee_sat_vbyte": 1,
-          "tps": 1427.33,
-          "utilization": 99.94,
-          "timestamp": 1797131484
-        },
-        {
-          "height": 979915,
-          "tx_count": 6084,
-          "avg_fee_sat_vbyte": 0,
-          "tps": 5.95,
-          "utilization": 99.88,
-          "timestamp": 1797132506
-        },
-        {
-          "height": 979916,
-          "tx_count": 3236,
-          "avg_fee_sat_vbyte": 2,
-          "tps": 1.5,
+          "tps": 6.27,
           "utilization": 99.8,
-          "timestamp": 1797134661
+          "timestamp": 1797193490
         },
         {
-          "height": 979917,
-          "tx_count": 4789,
+          "height": 980028,
+          "tx_count": 4828,
           "avg_fee_sat_vbyte": 0,
-          "tps": 37.12,
+          "tps": 12.98,
+          "utilization": 99.89,
+          "timestamp": 1797193862
+        },
+        {
+          "height": 980029,
+          "tx_count": 3506,
+          "avg_fee_sat_vbyte": 1,
+          "tps": 5.45,
+          "utilization": 99.8,
+          "timestamp": 1797194505
+        },
+        {
+          "height": 980030,
+          "tx_count": 4903,
+          "avg_fee_sat_vbyte": 1,
+          "tps": 10.11,
           "utilization": 99.88,
-          "timestamp": 1797134790
+          "timestamp": 1797194990
+        },
+        {
+          "height": 980031,
+          "tx_count": 5576,
+          "avg_fee_sat_vbyte": 1,
+          "tps": 10.31,
+          "utilization": 99.79,
+          "timestamp": 1797195531
+        },
+        {
+          "height": 980032,
+          "tx_count": 1989,
+          "avg_fee_sat_vbyte": 2,
+          "tps": 2.78,
+          "utilization": 56.93,
+          "timestamp": 1797196247
+        },
+        {
+          "height": 980033,
+          "tx_count": 7650,
+          "avg_fee_sat_vbyte": 0,
+          "tps": 212.5,
+          "utilization": 99.88,
+          "timestamp": 1797196283
+        },
+        {
+          "height": 980034,
+          "tx_count": 9507,
+          "avg_fee_sat_vbyte": 0,
+          "tps": 87.22,
+          "utilization": 99.79,
+          "timestamp": 1797196392
+        },
+        {
+          "height": 980035,
+          "tx_count": 5303,
+          "avg_fee_sat_vbyte": 1,
+          "tps": 8.1,
+          "utilization": 99.8,
+          "timestamp": 1797197047
         }
       ]
     }
