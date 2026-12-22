@@ -19,7 +19,7 @@ The README itself acts as the dashboard and is regenerated automatically on a 6 
 demonstrating a production-style, infrastructure-focused observability workflow rather
 than a traditional UI-driven approach.
 
-_Last updated: 2026-12-22 00:31 UTC_
+_Last updated: 2026-12-22 13:57 UTC_
 
 ## API Usage (GetBlock.io)
 - Calls used: **24**
@@ -27,8 +27,8 @@ _Last updated: 2026-12-22 00:31 UTC_
 ## Network Metrics
 | Chain | Block Height | TX Count | TPS (10 blk avg) | Block Util | Avg Fee |
 |------|-------------|----------|------------------|------------|---------|
-| Ethereum | 26682361 | 332 | 27.67 | 82.75% | 0.1 Gwei |
-| Bitcoin | 981116 | 2294 | 10.15 | 99.8% | N/A |
+| Ethereum | 26686380 | 206 | 17.17 | 39.07% | 0.2 Gwei |
+| Bitcoin | 981180 | 3051 | 3.03 | 99.8% | N/A |
 
 ## Visuals
 ### Transactions Trend
@@ -43,11 +43,11 @@ _Last updated: 2026-12-22 00:31 UTC_
 ## Whale Alerts (latest block)
 - Transaction hashes are truncated for readability.
 - Full hashes are available in `dashboards/metrics.json`
-- Bitcoin | 181.11 BTC | `6d2b9e7347c5…`
-- Bitcoin | 1130.46 BTC | `180909f2a709…`
-- Bitcoin | 110.64 BTC | `3e30523003f8…`
-- Bitcoin | 255.24 BTC | `a9f54010394d…`
-- Bitcoin | 358.51 BTC | `7c5b2f6f6178…`
+- Bitcoin | 165.28 BTC | `4d184249ba96…`
+- Bitcoin | 129.86 BTC | `dc6e9d0ac095…`
+- Bitcoin | 215.84 BTC | `4e8a6327e114…`
+- Bitcoin | 107.23 BTC | `583b777d311b…`
+- Bitcoin | 251.84 BTC | `67f8a0e4bdaa…`
 
 ## Run locally
 
